@@ -1,89 +1,103 @@
+# Olá! Eu sou Pedro Henrique 👋
 
-# Olá, me chamo **Pedro Henrique**!
+🎓 Bacharel em Ciência da Computação  
+💻 Desenvolvedor Full Stack | C#/.NET | React.js | Python | SQL  
+📍 São Paulo – SP, Brasil
 
-## Bem vindo ao meu perfil GitHub 👋
+Sou formado em Ciência da Computação e tenho experiência profissional inicial em desenvolvimento de software, além de projetos acadêmicos e práticos envolvendo aplicações Web, APIs REST e bancos de dados.
 
-> Tenho 25 anos, moro em São Paulo e sou formado em Ciência da Computação. Sou Desenvolvedor full stack aplicando conhecimentos em C#, .NET, Entity Framework Core, Python, SQL Server, MySQL, JavaScript e React.js no desenvolvimento de aplicações e APIs. Busco contribuir com soluções eficientes, participar de projetos desafiadores e evoluir continuamente em uma equipe colaborativa.
+Tenho conhecimentos em desenvolvimento Back-end com C# e .NET, desenvolvimento Front-end com React.js e JavaScript, integração entre aplicações e bancos de dados relacionais.
 
+Também venho ampliando meus conhecimentos em Python, automação de processos, análise de dados e Inteligência Artificial.
 
-## 🖥️ Tecnologias e Ferramentas:
- 
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" title = "microsoftsqlserver" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" title = "mysql" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" title = "csharp" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" title = "dotnetcore" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title = "python" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" title = "java" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" title = "figma" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" title = "canva" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title = "html5" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" title = "css3" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title = "javascript" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title = "react" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" title = "visual studio" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" title = "vscode" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" title = "trello" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title = "git" width="40" height="40"/></code>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" title = "github" width="40" height="40"/></code>
+## 🛠️ Tecnologias e ferramentas
 
-## 🚀 Projetos
+**Back-end**
+- C#
+- .NET / ASP.NET Core
+- Entity Framework Core
+- Java
+- APIs REST
 
-<div>
-  <h3>📌 Projeto SENAI (Front-end)</h3>
-  <p>Projeto desenvolvido durante o curso no SENAI focado em desenvolvimento front-end.</p>
-  <a href="https://github.com/Pedro-B-Alves/senai_sprint4_front-end" target="_blank">
-    <img src="https://img.shields.io/badge/Ver%20Projeto-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</div>
+**Front-end**
+- JavaScript
+- React.js
+- React Native
+- HTML5
+- CSS3
 
-<br>
+**Banco de dados**
+- Microsoft SQL Server
+- MySQL
+- SQL
 
-<div>
-  <h3>📌 Sistema de Cadastro</h3>
-  <p>Sistema para cadastro de usuários com foco em organização e manipulação de dados.</p>
-  <a href="https://github.com/Pedro-B-Alves/sistemaDeCadastro" target="_blank">
-    <img src="https://img.shields.io/badge/Ver%20Projeto-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</div>
+**Outras tecnologias e ferramentas**
+- Python
+- Git e GitHub
+- Postman
+- Swagger
+- Xamarin.Forms
+- Jira
 
-<br>
+**Automação, dados e Inteligência Artificial**
+- Pandas
+- Plotly
+- PyAutoGUI
+- Streamlit
+- Engenharia de Prompts
+- Ferramentas de IA generativa
 
-<div>
-  <h3>📌 Lista de Desejos (WishList)</h3>
-  <p>Aplicação para gerenciamento de desejos com interface simples e funcional.</p>
-  <a href="https://github.com/Pedro-B-Alves/WishList" target="_blank">
-    <img src="https://img.shields.io/badge/Ver%20Projeto-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</div>
+## 🚀 Projetos em destaque
 
-<br>
+### SP Medical Group — Aplicação Web Full Stack
 
-<div>
-  <h3>📌 Chat com TCP/IP</h3>
-  <p>Projeto de chat utilizando protocolo TCP/IP para comunicação entre usuários.</p>
-  <a href="https://github.com/Pedro-B-Alves/Chat" target="_blank">
-    <img src="https://img.shields.io/badge/Ver%20Projeto-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</div>
+Projeto individual de desenvolvimento de uma aplicação Web para gerenciamento de informações médicas, incluindo pacientes, médicos e consultas.
 
-### 📪 Contatos:
+- Front-end desenvolvido com React.js e JavaScript.
+- Back-end desenvolvido com C# e ASP.NET Core Web API.
+- Integração com Microsoft SQL Server utilizando Entity Framework Core.
+- Implementação de operações CRUD e autenticação com JWT.
+- Organização do Back-end com entidades, interfaces e padrão Repository.
+- Documentação de endpoints com Swagger e Postman.
 
-<div>
-  <a href="https://www.linkedin.com/in/pedro-b-alves/" target="_blank">
-    <img
-      src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-      style="border:0; display:block;"
-    />
-  </a>
-  <a href="https://linktr.ee/Pedro_B_Alves" target="_blank">
-    <img
-      src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white"
-      alt="Linktree"
-      style="border:0; display:block;"
-    />
-  </a>
-  <a href="mailto:pedro22carro@gmail.com?subject=Mensagem%20do%20GitHub" title="Enviar email">
-   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar email pelo Gmail">
-  </a>
-</div>
+**Tecnologias:** C#, .NET 5, ASP.NET Core, React.js, JavaScript, Entity Framework Core, SQL Server e JWT.
+
+[Visualizar projeto](https://github.com/Pedro-B-Alves/senai_sprint4_front-end/tree/main/SP%20Medical%20Group)
+
+### WishList — Aplicação Web Full Stack
+
+Projeto desenvolvido em equipe durante o curso Técnico em Desenvolvimento de Sistemas do SENAI.
+
+- Desenvolvimento de uma aplicação para gerenciamento de listas de desejos.
+- Funcionalidades de cadastro, visualização, pesquisa, filtragem e exclusão.
+- Integração entre interface Web, API REST e banco de dados.
+- Aplicação de validações e práticas de desenvolvimento colaborativo.
+
+**Tecnologias:** React.js, JavaScript, HTML, CSS, C#, .NET, ASP.NET Core, Entity Framework Core e SQL Server.
+
+[Visualizar repositório](https://github.com/Pedro-B-Alves/WishList)
+
+## 📚 Formação acadêmica
+
+- **Bacharelado em Ciência da Computação** — Universidade Paulista (UNIP).
+- **Técnico em Desenvolvimento de Sistemas** — Escola SENAI de Informática.
+
+## 🌱 Aprendizado contínuo
+
+Atualmente, continuo desenvolvendo meus conhecimentos em:
+
+- Desenvolvimento de software com C# e .NET.
+- Desenvolvimento de aplicações Web Full Stack.
+- Python e automação de processos.
+- Análise e visualização de dados.
+- Inteligência Artificial generativa e agentes de IA.
+
+## 📫 Contato
+
+- **LinkedIn:** [Pedro Henrique](https://www.linkedin.com/in/pedro-b-alves/)
+- **Portfólio:** [Meus projetos](https://linktr.ee/Pedro_B_Alves)
+- **E-mail:** pedro22carro@gmail.com
+
+---
+
+Estou em busca de oportunidades na área de Tecnologia da Informação, especialmente em desenvolvimento de software, nas quais possa contribuir com meus conhecimentos, adquirir experiência e continuar evoluindo profissionalmente.
